@@ -6,14 +6,18 @@ $mv -> seo -> mergeParams($content, 'name');
 $fields = [
 	['Name', 'char', 'name', ['required' => true]],
 	['Email', 'email', 'email'],
-	['Theme', 'enum', 'theme', ['empty_value' => 'Not selected', 'required' => 1,
-							   'values_list' => ['business' => 'Business question',
-												 'tecnical' => 'Technical question',
-												 'commertial' => 'Commercial offer',
-												 'other' => 'Other']]],
-	
+	['Theme', 'enum', 'theme', [
+			'empty_value' => 'Not selected',
+			'required' => true,
+			'values_list' => [
+				'business' => 'Business question',
+				'tecnical' => 'Technical question',
+				'commertial' => 'Commercial offer',
+				'other' => 'Other'
+			]
+		]
+	],
 	['Image', 'image', 'image', ['required' => true, 'files_folder' => 'uploads']],
-
 
 	/*
 	Extra files fields to try.
