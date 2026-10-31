@@ -11,7 +11,7 @@ RewriteEngine on
 RewriteBase /
 
 # Restrict direct access to sensitive application directories and files
-RewriteRule ^(config|core|models|plugins|views|log|customs|vendor)\/.* index.php [L]
+RewriteRule ^(config|core|models|plugins|views|log|customs|deploy|vendor)\/.* index.php [L]
 RewriteRule ^(composer|readme|license) index.php [NC,L]
 RewriteRule ^\. index.php [R=404,L]
 
