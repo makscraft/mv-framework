@@ -70,7 +70,7 @@ color: #fff; padding: 15px; width: 450px;}
 form input[type='checkbox']{margin-right: 4px;}
 form label{cursor: pointer;}
 form div.buttons{padding-top: 20px;}
-form .image-input{width: 300px; padding: 10px 0; border: 1px solid transparent; border-radius: 6px;}
+form .image-input, form .file-input{width: 300px; padding: 10px 0; border: 1px solid transparent; border-radius: 6px;}
 form .file-params{margin-bottom: 15px;}
 form .file-params span.delete, form .multiple-files-data span.delete{margin-left: 12px; color: #1cb596; cursor: pointer;}
 form .multiple-files-data{width: 600px;}
