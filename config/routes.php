@@ -24,7 +24,7 @@
  * You can combine the above patterns with any number of URL parts.
  */
 
-$mvFrontendRoutes = [
+return [
 
 '/' => 'view-index.php',
 'e404' => 'view-404.php',

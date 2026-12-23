@@ -10,6 +10,6 @@
  * Example: ['Products', 'CatalogReviews']
  */
 
-$mvActiveModels = [
+return [
 	'Pages', 'Blocks', 'Seo'
 ];

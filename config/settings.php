@@ -7,7 +7,7 @@
  * Retrieve any value using the Registry::get('name') method.
  */
 
-$mvMainSettings = [
+return [
 
 //Supported regional packages for internationalization located at ~adminpanel/i18n/
 //'us' - american, the same as english ('en') exept for date format.

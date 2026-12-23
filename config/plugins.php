@@ -11,4 +11,4 @@
  * Example: ['Search', 'ShopCart']
  */
 
-$mvActivePlugins = [];
+return [];

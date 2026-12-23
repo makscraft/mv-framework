@@ -8,7 +8,7 @@
  * You can retrieve any value using the Registry::get('name') method.
  */
  
-$mvSetupSettings = [
+return [
 
 //Current build of the application, increase this value to drop cache in production environment.
 'Build' => 1,
