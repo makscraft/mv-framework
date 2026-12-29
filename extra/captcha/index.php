@@ -28,6 +28,12 @@ for($i = 0; $i < $number; $i ++)
 	imagechar($image, 5, $x, $y, $string[$i], $color);
 }
 
+if(Http::fromGet('h') === Form::generateCaptchaToken())
+{
+	Session::start();
+	Session::set('form_captcha', $string);
+}
+
 header('Expires: Wed, 1 Jan 1997 00:00:00 GMT');
 header('Last-Modified: '.gmdate('D, d M Y H:i:s').' GMT');
 header('Cache-Control: no-store, no-cache, must-revalidate');
@@ -36,9 +42,3 @@ header('Pragma: no-cache');
 header('Content-type: image/png');
 
 imagepng($image);
-
-if(Http::fromGet('h') === Form::generateCaptchaToken())
-{
-	Session::start();
-	Session::set('form_captcha', $string);
-}

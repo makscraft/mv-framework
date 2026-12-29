@@ -1,2 +1,1 @@
-# Allowes the http access to files
-RewriteEngine off
+Require all denied

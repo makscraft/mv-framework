@@ -1,0 +1,4 @@
+Require all granted
+AddDefaultCharset UTF-8
+Options -Indexes
+RewriteEngine off
