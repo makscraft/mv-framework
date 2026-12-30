@@ -28,7 +28,7 @@ for($i = 0; $i < $number; $i ++)
 	imagechar($image, 5, $x, $y, $string[$i], $color);
 }
 
-if(Http::fromGet('h') === Form::generateCaptchaToken())
+if(Security::checkHashValues(Form::generateCaptchaToken(), Http::fromGet('h')))
 {
 	Session::start();
 	Session::set('form_captcha', $string);
