@@ -15,16 +15,16 @@ $chars = [
 
 $number = count($chars) - 1;
 
-for($i = 0; $i < mt_rand(3, 5); $i ++)
-	$string .= $chars[mt_rand(0, $number)];
+for($i = 0; $i < random_int(3, 5); $i ++)
+	$string .= $chars[random_int(0, $number)];
 		
 $number = strlen($string);
 
 for($i = 0; $i < $number; $i ++)
 {
-	$color = imagecolorallocate($image, mt_rand(100, 200), mt_rand(100, 200), mt_rand(100, 200));
-	$x = mt_rand(2, 12) + $i * 20;
-	$y = mt_rand(1, 10);
+	$color = imagecolorallocate($image, random_int(100, 200), random_int(100, 200), random_int(100, 200));
+	$x = random_int(2, 12) + $i * 20;
+	$y = random_int(1, 10);
 	imagechar($image, 5, $x, $y, $string[$i], $color);
 }
 
